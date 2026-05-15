@@ -1,0 +1,58 @@
+/* GymTrack – Custom Styles */
+
+:root {
+  --gt-primary: #1a73e8;
+  --gt-dark:    #1c2333;
+  --gt-accent:  #f4a261;
+  --gt-bg:      #f4f6fb;
+}
+
+body {
+  background: var(--gt-bg);
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+/* Navbar */
+.gt-navbar {
+  background: var(--gt-dark);
+  box-shadow: 0 2px 8px rgba(0,0,0,.25);
+}
+.gt-navbar .navbar-brand { font-size: 1.3rem; letter-spacing: .5px; }
+.gt-navbar .nav-link { font-size: .9rem; padding: .5rem .85rem; border-radius: 6px; transition: background .2s; }
+.gt-navbar .nav-link:hover, .gt-navbar .nav-link.active { background: rgba(255,255,255,.12); }
+
+/* Card header */
+.gt-card-header {
+  background: var(--gt-dark);
+  color: #fff;
+  font-weight: 600;
+  font-size: .92rem;
+  padding: .65rem 1rem;
+}
+
+/* Stat cards */
+.gt-stat-card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,.08);
+  transition: transform .2s, box-shadow .2s;
+}
+.gt-stat-card:hover { transform: translateY(-3px); box-shadow: 0 6px 20px rgba(0,0,0,.12); }
+.stat-icon { margin-bottom: .4rem; }
+.stat-number { font-size: 1.8rem; font-weight: 700; line-height: 1.1; }
+.stat-label  { font-size: .78rem; text-transform: uppercase; letter-spacing: .5px; color: #6c757d; }
+
+/* Tables */
+.table th { font-size: .82rem; text-transform: uppercase; letter-spacing: .4px; }
+.table td  { vertical-align: middle; }
+
+/* Footer */
+.gt-footer { border-top: 1px solid #dee2e6; }
+
+/* Text orange helper */
+.text-orange { color: #f4a261 !important; }
+
+/* Responsive tweak */
+@media (max-width: 576px) {
+  .stat-number { font-size: 1.4rem; }
+}
